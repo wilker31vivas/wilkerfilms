@@ -1,0 +1,16 @@
+{
+    "title": "Mis Películas Favoritas",
+    "filterTitle": "Filtrar por:",
+    "original": "Orden Original",
+    "old": "Más Antiguas",
+    "recent": "Más Recientes",
+    "short": "Duración: corta a larga",
+    "large": "Duración: larga a corta",
+    "showMore": "Ver más",
+    "back": "Regresar",
+    "releaseDate": "Fecha de Estreno",
+    "assessment": "Valoración de los Usuarios",
+    "duration": "Duración",
+    "genres": "Géneros",
+    "synopsis": "Sinopsis"
+}

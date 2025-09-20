@@ -1,0 +1,16 @@
+{
+    "title": "My Favorite Movies",
+    "filterTitle": "Filter by:",
+    "original": "Original Order",
+    "old": "Oldest First",
+    "recent": "Newest First",
+    "short": "Duration: Short to Long",
+    "large": "Duration: Long to Short",
+    "showMore": "Show More",
+    "back": "Go Back",
+    "releaseDate": "Release Date",
+    "assessment": "User Rating",
+    "duration": "Duration",
+    "genres": "Genres",
+    "synopsis": "Synopsis"
+}
