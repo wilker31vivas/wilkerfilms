@@ -1,69 +1,37 @@
-# React + TypeScript + Vite
+# 🎬 WilkerFilms
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**WilkerFilms** es un sitio web desarrollado con **React + TypeScript** que muestra una lista de mis películas favoritas.  
+Permite explorar, filtrar y ver detalles de cada película de forma dinámica e intuitiva.  
 
-Currently, two official plugins are available:
+La aplicación es **responsiva**, multilenguaje 🌐 y está construida sobre la API de [TheMovieDB](https://www.themoviedb.org/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔗 Enlace
 
-## Expanding the ESLint configuration
+👉 [Demo en vivo](https://wilkerfilms.netlify.app)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## ✨ Características
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- 🎥 **Listado de películas favoritas**.  
+- 🌐 **Multilenguaje**: Inglés 🇺🇸, Portugués 🇧🇷 y Español 🇪🇸.  
+- 🧭 **Navbar de filtros** por orden, fecha de lanzamiento y duración.  
+- 🔎 **Detalles de películas** con información obtenida desde **TheMovieDB API**.  
+- 🛣️ **Navegación dinámica** con React Router.  
+- 📱 **Diseño responsivo**, adaptable a escritorio y dispositivos móviles.
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+📂 Tecnologías utilizadas
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+* ⚛️ React
+* 🟦 TypeScript
+* 🛣️ React Router
+* 🎬 TheMovieDB API
+* 🎨 CSS / estilos responsivos
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+🌐 Idiomas
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+* Inglés 🇺🇸
+* Portugués 🇧🇷
+* Español 🇪🇸
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+👤 Autor
+
+Proyecto desarrollado por Wilker Vivas
